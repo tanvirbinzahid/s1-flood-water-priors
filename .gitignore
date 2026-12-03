@@ -1,0 +1,22 @@
+# data, caches, checkpoints and run outputs are never committed
+dataset/
+cache_*/
+models*/
+logs*/
+.torch_cache/
+.hf_cache/
+/results_*/
+paper/
+tmp/
+__pycache__/
+*.pyc
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.f16
+*.u8
+*.i8
+*.zarr
+*.tif
+gpu_duty.txt
