@@ -88,6 +88,6 @@ for i, ((name, (img2, kw2, t2), veto, need, col), y) in enumerate(zip(rows, ys))
     thumb(X_OUT, y, lab, LAB, 'three-class\nmap' if i == 0 else None)
     ax.text(X_REQ, ym, need, ha='left', va='center', fontsize=FS, color='#222222', linespacing=1.1)
 ax.text(X_REQ, ys[0] + T + 0.04, 'requires', ha='left', va='bottom', fontsize=FS, color='#333333')
-ax.text(FW - 0.04, 0.02, 'map colours: dark = no water, blue = permanent water, orange = flood', ha='right', va='bottom',
+ax.text(X_IN1, 0.02, 'map colours: dark = no water, blue = permanent water, orange = flood', ha='left', va='bottom',
         fontsize=FS, color='#444444')
 save(fig, 'fig1')
