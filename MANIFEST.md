@@ -44,6 +44,7 @@ Every script, grouped by role. Shared modules are imported by the scripts above 
 - `summ_tgrs.py`
 - `summ_tm.py`
 - `anomaly_diag.py`
+- `tol_check.py`
 
 ## Figures
 - `figstyle_jstars.py`

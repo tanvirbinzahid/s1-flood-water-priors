@@ -121,6 +121,7 @@ from `gpu_duty.txt` (default 0.65; write 1.0 for full speed).
 | Location controls, map error, label budget | `queue_tgrs.sh` | `eval_maperr.py`, `summ_tgrs.py` |
 | Brightness matching | `match_select.py`, `ks_preshift.py` | `iso_match_ks.py` |
 | Events 1111009 and EMSR273 | -- | `anomaly_diag.py A\|B` |
+| Reliability with a 0.01 tolerance | -- | `tol_check.py` |
 | TerraMind-base on Kuro Siwo | `flood_tm.py --inp ev\|evpre --seed S` | `summ_tm.py` |
 
 Figures are written to `paper/figures_jstars/`:
@@ -145,6 +146,7 @@ python stats_tgrs.py    # Kuro Siwo official split: paired contrasts and event-l
 python summ_geoid.py    # GEOID-Flood
 python summ_tgrs.py     # location controls, map error, label budget
 python summ_tm.py       # TerraMind
+python tol_check.py     # events improved / worsened beyond a tolerance
 ```
 
 `summ_cv.py` (which also measures brightness offsets from the images) and `eval_sup_means.py` need the prepared
